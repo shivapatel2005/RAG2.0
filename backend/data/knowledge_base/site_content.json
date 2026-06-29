@@ -1,0 +1,269 @@
+{
+  "institution": {
+    "name": "Nalla Narasimha Reddy Group of Institutions",
+    "shortName": "NNRG",
+    "fullLegalName": "Nalla Narasimha Reddy Education Society's Group of Institutions",
+    "established": 2009,
+    "address": "Korremula 'X' Road, Via Narapally, Chowdariguda (Vill), Ghatkesar (Mandal), Medchal (Dist), Hyderabad - 500088",
+    "website": "https://nnrg.edu.in",
+    "tagline": "Globally competent, ethically strong professionals."
+  },
+  "contact": {
+    "phone": "+91 8886531118",
+    "admissionEnquiry": "+91 9985311103",
+    "generalEnquiry": "9885294405",
+    "scholarships": "9885294408",
+    "examBranch": "9885294439",
+    "admissionEmail": "nnrgadmission@nnrg.edu.in",
+    "adminEmail": "admin@nnrg.edu.in",
+    "placementEmail": "tpo@nnrg.edu.in",
+    "website": "https://nnrg.edu.in",
+    "erpPortal": "https://exams-nnrg.in",
+    "webMail": "https://webmail1.hostinger.in"
+  },
+  "accreditations": [
+    "NAAC A+ Grade",
+    "NBA Accredited (CSE, ECE, ME - 2018; Pharmacy - 2025)",
+    "UGC 2(f) Recognized",
+    "ISO 9001:2015 Certified",
+    "NPTEL Local Chapter (Code: 421)"
+  ],
+  "affiliations": [
+    { "body": "JNTUH", "details": "Affiliated – Jawaharlal Nehru Technological University, Hyderabad" },
+    { "body": "AICTE", "details": "Approved – All India Council for Technical Education, New Delhi" },
+    { "body": "PCI", "details": "Approved – Pharmacy Council of India, New Delhi" },
+    { "body": "UGC", "details": "Recognized under Section 2(f) of UGC Act 1956" },
+    { "body": "NAAC", "details": "Accredited with A+ Grade" },
+    { "body": "NBA", "details": "Accredited for CSE, ECE, Mechanical Engineering (2018); Pharmacy (2025)" },
+    { "body": "ISO", "details": "ISO 9001:2015 Certified" },
+    { "body": "NPTEL", "details": "Local Chapter (Code: 421) – Active" },
+    { "body": "DELNET", "details": "Institutional Member – Digital Library Network" }
+  ],
+  "vision": "To be a premier institution ensuring globally competent and ethically strong professionals.",
+  "mission": [
+    "To provide higher education by refining traditional methods of teaching to make globally competent professionals.",
+    "To impart quality education by providing state-of-the-art infrastructure and innovative research facilities.",
+    "To practise and promote high standards of professional ethics, transparency and accountability."
+  ],
+  "salientFeatures": [
+    "State-of-the-Art Laboratories",
+    "Advanced English Communication Skills Laboratories",
+    "600 Mbps Internet bandwidth with Wi-Fi coverage",
+    "Central Library with 30,000+ volumes",
+    "Digital Library with NPTEL video resources",
+    "Research & Development Cell",
+    "Placement Training from First Year",
+    "Industry Institute Interaction Cell (IIIC)",
+    "Entrepreneurship Development Cell (EDC)",
+    "Higher Education Guidance"
+  ],
+  "schools": [
+    {
+      "name": "School of Engineering",
+      "established": 2009,
+      "programs": {
+        "btech": [
+          { "code": "CSE", "name": "Computer Science & Engineering" },
+          { "code": "CSE-AIML", "name": "Artificial Intelligence & Machine Learning" },
+          { "code": "CSE-DS", "name": "Data Science" },
+          { "code": "ECE", "name": "Electronics & Communication Engineering" },
+          { "code": "EEE", "name": "Electrical & Electronics Engineering" },
+          { "code": "MECH", "name": "Mechanical Engineering" },
+          { "code": "CIVIL", "name": "Civil Engineering" },
+          { "code": "IT", "name": "Information Technology" },
+          { "code": "H&S", "name": "Humanities & Sciences" }
+        ],
+        "mtech": [
+          "Computer Science & Engineering",
+          "VLSI & Embedded Systems",
+          "Machine Design"
+        ]
+      }
+    },
+    {
+      "name": "School of Pharmacy",
+      "established": 2009,
+      "programs": {
+        "ugpg": ["B.Pharmacy (4-year)", "M.Pharmacy — Pharmaceutics", "M.Pharmacy — Pharmaceutical Analysis"]
+      },
+      "notes": "NBA Accreditation for UG Pharmacy Program (3 years, 2025)."
+    },
+    {
+      "name": "School of Management Sciences",
+      "established": 2009,
+      "programs": {
+        "ugpg": ["MBA (2-year), intake 60 — Marketing, Finance, Human Resources"]
+      },
+      "notes": "All specializations approved by JNTUH."
+    }
+  ],
+  "transport": {
+    "summary": "NNRG's campus is located approximately 17 km from Secunderabad/Koti and 10 km from Uppal Ring Road on the Warangal Highway. The college provides a large fleet of buses from almost all corners of Hyderabad.",
+    "fee": "Rs. 20,000 to Rs. 30,000 per year depending on the distance from the pick-up point.",
+    "note": "TSRTC city buses also run at regular frequency toward Ghatkesar, Korremula and Narapally. All buses arrive at NNRG by 8:45 AM.",
+    "routes": [
+      { "route": 1, "driver": "Narendra Kumar", "phone": "93909 43533", "bus": "AP 29W 2296", "stops": [["Miyapur","7:10"],["JNTU","7:15"],["KPHB","7:20"],["Vivekananda Kaman","7:25"],["Kukatpally","7:26"],["Moosapet","7:30"],["Sanath Nagar","7:35"],["Balanagar","7:40"],["Paradise","7:55"],["Sangeet X Roads","8:00"],["Tarnaka","8:10"],["Habsiguda","8:15"],["Peerzadiguda","8:30"],["NNRG","8:45"]] },
+      { "route": 2, "driver": "G Yadagiri", "phone": "9398678241", "bus": "AP 29V 2910", "stops": [["Moosapet Flyover","7:20"],["Erragadda","7:25"],["SR Nagar","7:30"],["Mytrivanam","7:35"],["Yosufguda","7:48"],["Life Style","7:55"],["Sangeeth","8:15"],["Tarnaka","8:20"],["Peerzadiguda","8:30"],["NNRG","8:45"]] },
+      { "route": 3, "driver": "V Tirupathi", "phone": "99490 39544", "bus": "TS 08UE 2604", "stops": [["Musheerabad","7:30"],["Padma Rao Nagar","7:35"],["Seethaphal Mandi","7:40"],["Warasiguda","7:45"],["Ramnagar Gundu","7:53"],["Amberpet","8:07"],["Ramanthapur","8:10"],["Uppal Ring Road","8:20"],["NNRG","8:45"]] },
+      { "route": 4, "driver": "Ravi", "phone": "9908804917", "bus": "TS 08UE 2605", "stops": [["Mehdipatnam","7:20"],["Masabtank","7:25"],["NTR Stadium","7:35"],["Himayat Nagar","7:40"],["Tilak Nagar","7:47"],["6 Number","7:50"],["Amberpet","7:55"],["Ramanthapur Stop 1","8:00"],["Ramanthapur Stop 3","8:10"],["NNRG","8:45"]] },
+      { "route": 5, "driver": "Ramreddy", "phone": "9848839076", "bus": "AP 29V 4872", "stops": [["Sagar X Roads","7:50"],["Hastina Puram","7:54"],["B N Reddy Nagar","8:00"],["NGO's Colony","8:05"],["Auto Nagar","8:14"],["RTC Colony","8:20"],["Hayath Nagar","8:22"],["Kuntloor","8:25"],["NNRG","8:45"]] },
+      { "route": 6, "driver": "S Gopal", "phone": "9618682774", "bus": "AP 29V 9516", "stops": [["Malakpet (Yashoda)","7:50"],["TV Tower","7:53"],["Dilshuknagar","7:54"],["Kothapet","8:00"],["Nagole","8:12"],["Bandlaguda","8:15"],["Tatti Annaram","8:20"],["NNRG","8:45"]] },
+      { "route": 7, "driver": "Sudhakar", "phone": "8184989142", "bus": "AP 29V 2921", "stops": [["TKR Kaman","7:30"],["Santosh Nagar","7:37"],["Champapet","7:40"],["Saroor Nagar","7:50"],["LB Nagar","8:00"],["Alkapuri","8:05"],["Nagole","8:10"],["NNRG","8:45"]] },
+      { "route": 8, "driver": "Naresh", "phone": "8686747628", "bus": "AP 29V 2865", "stops": [["Nagaram X Road","7:35"],["ECIL X Road","7:45"],["Mallapur","7:56"],["DPS","8:02"],["Habsiguda (NGRI)","8:13"],["Survey of India","8:17"],["Peerzadiguda Common","8:25"],["Medipalli Sampoorna Hotel","8:34"],["NNRG","8:45"]] },
+      { "route": 9, "driver": "P Arogyaiah", "phone": "9849654661", "bus": "AP 29W 2297", "stops": [["Three Temples","7:35"],["Anandbagh","7:43"],["Malkajgiri","7:55"],["Prashanth Nagar","8:00"],["Lalapet","8:03"],["HB Colony","8:10"],["NNRG","8:45"]] },
+      { "route": 10, "driver": "Venkatesh", "phone": "9866690906", "bus": "AP 29V 9517", "stops": [["Suchitra X Road","7:05"],["Old Alwal IG Statue","7:10"],["Alwal","7:30"],["Sainikpuri","7:45"],["Dammaiguda","8:05"],["Nagaram X Road","8:10"],["Rampally X Road","8:15"],["RL Nagar","8:20"],["NNRG","8:45"]] },
+      { "route": 11, "driver": "K. Sreedhar", "phone": "9133944846", "bus": "AP 29V 2911", "stops": [["Yapral Bus Stop","7:35"],["Neredmet X Roads","7:45"],["AS Rao Nagar Signals","7:55"],["ECIL Municipal Office","8:00"],["Moula Ali","8:05"],["HB Colony Stop 1","8:10"],["Bolligudem","8:20-8:25"],["Chengicherla X Road","8:35"],["NNRG","8:45"]] },
+      { "route": 12, "driver": "Mahender Reddy", "phone": "8179749311", "bus": null, "stops": [["Chiluka Nagar Circle","8:05"],["Bommak Garden","8:10"],["Boduppal Saibaba Temple","8:14"],["Sunny Bekery","8:18"],["Sri Chaitanya School","8:22"],["Anutex","8:26"],["NNRG","8:45"]] }
+    ]
+  },
+  "cafeteria": {
+    "summary": "NNRG has a dedicated campus cafeteria designed to provide tasty and healthy food to students and staff. The cafeteria is Multi-Cuisine, health-rich, hygienic and attractively maintained.",
+    "menu": "The cafeteria features a wide range of menus including Chinese, Italian, Thai, and many more cuisines, prepared by experienced chefs using high-quality ingredients.",
+    "hygiene": [
+      "Special care during food preparation with high-quality ingredients.",
+      "Kitchen and surroundings maintained with strict cleanliness standards.",
+      "Dining space kept clean to ensure student health.",
+      "Top-notch infrastructure for relaxation and socialising."
+    ],
+    "store": "Adjacent to the cafeteria is the campus store called READERS, which stocks stationery, gift articles, Xerox (photocopy) services, and energy drinks."
+  },
+  "placements": {
+    "summary": "NNRG has a well-established Training & Placement Cell (T&P Cell) that ensures a smooth transition from classroom to the corporate world.",
+    "contactEmail": "tpo@nnrg.edu.in",
+    "visionGoals": [
+      "Facilitate 100% placement for all eligible students.",
+      "Impart leadership and employability skills to match corporate expectations.",
+      "Plan and implement Integrated Personality Development Programmes (IPDP) from First Year.",
+      "Arrange lectures, seminars and interactive sessions with Technical & HR experts."
+    ],
+    "trainingByYear": [
+      { "year": "1st Year", "activities": "JAM Sessions, Dumb Charades, English plays/skits, Paper Presentations, Story Telling, Debate, Puzzles, Aptitude Introduction, News Reading, Sports Commentary, English Movies" },
+      { "year": "2nd Year", "activities": "Aptitude, Writing Skills, Mini Project Assignments, Presentation Skills, Reading Comprehension, Listening Skills, Team Work Games" },
+      { "year": "3rd Year", "activities": "Interview Skills, Aptitude Training (External), Resume Writing, Technical Skills Upgrading, Group Discussion, Role Plays, Case Studies" },
+      { "year": "4th Year", "activities": "Aptitude Tests, Mock Interviews, Technical Skills Upgrading, Resume Writing, Business Etiquettes, Group Discussion, JAM" },
+      { "year": "Awareness Programs", "activities": "Overseas Education, Public Sector Exams, GATE, CAT, MAT, IES Coaching" }
+    ],
+    "trainingFacilities": [
+      "Personality Development Camps",
+      "Soft Skills and Employability Workshops",
+      "Mock Written Tests, Group Discussions and Interviews",
+      "Foreign Languages Training",
+      "GATE, CAT, GMAT, TOEFL, GRE, IELTS & IES Coaching",
+      "Industrial Visits & Tours",
+      "Advanced Communication Skills Lab",
+      "Group Discussion and Interview Rooms"
+    ],
+    "recentHighlights": [
+      "TCS Digital and TCS NINJA placements for B.Tech 2026 batch",
+      "Infosys placements for B.Tech 2026 batch",
+      "ICICI Bank On Campus Drive for MBA 2026 batch (June 2026)",
+      "Sutherland On Campus Drive for B.Tech 2026 batch",
+      "Divi's Laboratories Pool Campus for B.Pharmacy 2026 batch",
+      "10000 Coders On Campus Drive for B.Tech 2026 batch",
+      "Aurobindo Telangana Mega Off Campus Drive for B.Pharmacy",
+      "Zentree Labs On Campus Drive for B.Tech 2025 batch",
+      "Nucleonix Systems On Campus Drive for ECE 2026 batch"
+    ]
+  },
+  "library": {
+    "summary": "The NNRG Central Library spans a floor area of 1,400 sq. metres and serves as the primary knowledge hub of the institution. It is fully computerized using the KOHA Integrated Library Management Software and is an Institutional Member of DELNET.",
+    "collection": [
+      { "type": "Books", "total": "30,000+" },
+      { "type": "CD/DVDs", "total": "500" },
+      { "type": "Project Reports", "total": "400" },
+      { "type": "Print Journals", "total": "228" },
+      { "type": "Online Journals (via DELNET)", "total": "600+" }
+    ],
+    "services": [
+      "Lending Section — Open access system; registered users can borrow books.",
+      "Periodical Section — 228 print journals in Engineering, Management, and Pharmacy disciplines.",
+      "Reference Section — GATE books, encyclopedias, dictionaries, handbooks, thesis copies.",
+      "Digital Library — 32 systems with LAN and 10 Mbps internet; NPTEL IIT lecture videos.",
+      "Reprographic Services — Photocopying at Rs. 1/- per page.",
+      "OPAC — Online Public Access Catalogue available on intranet."
+    ],
+    "borrowingPrivileges": [
+      { "category": "UG Students", "books": 3, "period": "15 Days", "lateFee": "Rs. 1.00 per day" },
+      { "category": "PG Students", "books": 3, "period": "15 Days", "lateFee": "Rs. 1.00 per day" },
+      { "category": "Teaching Staff", "books": 4, "period": "One Month", "lateFee": "—" },
+      { "category": "Non-Teaching Staff", "books": 2, "period": "One Month", "lateFee": "—" }
+    ],
+    "timings": "8:30 AM to 5:00 PM on all working days.",
+    "staff": [
+      { "name": "K. Srinivas", "designation": "Librarian" },
+      { "name": "B. Umamaheswara Rao", "designation": "Assistant Librarian" },
+      { "name": "B. Jyothi", "designation": "Library Assistant" },
+      { "name": "Y. Lavanya", "designation": "Library Attender" },
+      { "name": "S. Jyothi", "designation": "Library Attender" }
+    ]
+  },
+  "sports": {
+    "summary": "NNRG recognizes the importance of physical fitness, mental agility, team spirit and discipline. The campus is enriched with extensive sports infrastructure for both outdoor and indoor games.",
+    "outdoor": ["Athletics Track & Field with Gallery", "Badminton Court", "Basket Ball Court", "Cricket (Outfield & Net Practice)", "Football Field", "Kabaddi Court", "Kho-Kho Court", "Volleyball Court", "Teni-Coit Court"],
+    "indoor": ["Indoor Stadium with Table Tennis (Men & Women)", "Caroms (Men & Women)", "Chess (Men & Women)"],
+    "faculty": [
+      { "name": "Raju Odela", "designation": "Physical Director" },
+      { "name": "Sahana Naddunuri", "designation": "Physical Director" },
+      { "name": "V Vijay Kumar", "designation": "Physical Director" },
+      { "name": "B Yakaiah", "designation": "Physical Director" },
+      { "name": "A Narasimha Nayak", "designation": "Physical Director" },
+      { "name": "D Vijay Kumar", "designation": "Physical Director" }
+    ],
+    "annualActivities": [
+      "Students are encouraged to participate in Inter-College, University-level, State, and National Tournaments.",
+      "Special coaching camps are organised yearly for Track & Field, Badminton, Basketball, Cricket, Football, Kabaddi, Kho-Kho, Table Tennis, Throwball, and Volleyball.",
+      "Outstanding sports performers receive awards during Annual Sports Day celebrations.",
+      "Bus facilities are provided for evening practice sessions."
+    ],
+    "achievements": [
+      { "year": "2023-24", "tournament": "Telangana State Weight Lifting Championship", "event": "Weight Lifting", "result": "1st Place" },
+      { "year": "2023-24", "tournament": "KPRIT Cricket Championship", "event": "Cricket", "result": "1st Place" },
+      { "year": "2022-23", "tournament": "Chief Minister's Cup", "event": "Hockey", "result": "1st Place" },
+      { "year": "2022-23", "tournament": "44th Junior Boys Inter-District Handball Championship", "event": "Handball", "result": "3rd Place" },
+      { "year": "2017-18", "tournament": "Bharathi Engineering College Independence Cup", "event": "Basketball", "result": "2nd Place" },
+      { "year": "2014-15", "tournament": "JNTUH Central Zone Kabaddi Tournament", "event": "Kabaddi", "result": "2nd Place" },
+      { "year": "2014-15", "tournament": "JNTUH Central Zone Chess Tournament", "event": "Chess", "result": "2nd Place" }
+    ]
+  },
+  "campusFacilities": {
+    "girlsHostel": "NNRG provides a dedicated Girls Hostel in a 2-acre campus with all modern facilities including spacious rooms, a study room, hot water facility, delicious food, entertainment features, a hygienic and safe environment, and quality infrastructure.",
+    "internet": "The campus is equipped with 600 Mbps internet bandwidth with full Wi-Fi coverage across the campus. The digital library provides a dedicated 10 Mbps connection with 32 systems on LAN.",
+    "seminarHall": "NNRG has a dedicated seminar hall for lectures, conferences, expert talks, faculty development programs, and other academic events.",
+    "rndCell": [
+      { "name": "Incubation Centre", "details": "For student innovation and startup development." },
+      { "name": "Robotics Development Centre", "details": "For hands-on problem-solving and technical learning." },
+      { "name": "IIC (Institution's Innovation Council)", "details": "Organizes innovation and entrepreneurship activities." },
+      { "name": "EDC (Entrepreneurship Development Cell)", "details": "Fosters business and startup skills." },
+      { "name": "IIIC (Industry Institute Interaction Cell)", "details": "Manages MoUs, internships, and tech camps with industry." }
+    ],
+    "nccNss": [
+      { "name": "NCC (National Cadet Corps)", "details": "Promotes discipline and patriotism among students." },
+      { "name": "NSS (National Service Scheme)", "details": "Facilitates community service and social outreach activities." }
+    ],
+    "studentClubs": "Various departmental clubs including the Pharmacy Club, NIKROS (ECE Robotics/IoT Club), and the Elite Gathering Public Speaking Club.",
+    "antiRagging": "NNRG has a dedicated Anti-Ragging Cell to ensure a safe and respectful campus environment for all students.",
+    "womenCell": "The Women Cell addresses the welfare and safety of female students and staff on campus.",
+    "grievanceCell": "NNRG has a formal Grievance and Redressal Cell to address complaints and concerns of students and staff. An Ombudsperson has also been appointed as per UGC norms."
+  },
+  "events": [
+    { "title": "ICICI Bank Campus Drive", "details": "On-campus recruitment for MBA 2026 batch", "date": "June 10, 2026" },
+    { "title": "TCS Digital & NINJA Placements", "details": "B.Tech 2026 batch placed in TCS Digital and TCS NINJA", "date": "2025-26" },
+    { "title": "Parampara 2026", "details": "National Level Management Fest by School of Management Sciences", "date": "April 10, 2026" },
+    { "title": "Model United Nations (MUN 2026)", "details": "Conducted at NNRG campus", "date": "March 12-13, 2026" },
+    { "title": "Pharmasamprathi 2026", "details": "National-level 2-day technical symposium by School of Pharmacy", "date": "Feb 26-27, 2026" },
+    { "title": "ATAL FDP on AI & IoT (ECE)", "details": "AICTE-sponsored Faculty Development Programme", "date": "Dec 1-6, 2025" },
+    { "title": "IBM Skills Build Program", "details": "AI & Cyber Security program for IV-year CSE students", "date": "March 26-29, 2025" },
+    { "title": "1st Graduation Ceremony", "details": "NNRG's First-ever Graduation Day Celebrations", "date": "Oct 27, 2025" },
+    { "title": "MSME 5.0 Idea Hackathon", "details": "NNRG hosted as Host Institute; winners announced", "date": "2025" },
+    { "title": "IRISET MoU", "details": "NNRG signed MoU with IRISET, Secunderabad", "date": "Oct 6, 2025" },
+    { "title": "SIH 2025 Internal Hackathon", "details": "Smart India Hackathon internal selection round", "date": "Sep 25, 2025" },
+    { "title": "GPAT Ranker 2026", "details": "Congratulations to GPAT Rankers from School of Pharmacy", "date": "2026" },
+    { "title": "Microsoft Azure AI FDP", "details": "5-Day Faculty Development Program by CSE Dept.", "date": "Aug 4-8, 2025" },
+    { "title": "NPTEL Awareness E-Workshop", "details": "Live session with NPTEL for campus awareness", "date": "July 25, 2025" },
+    { "title": "NBA Accreditation (Pharmacy)", "details": "School of Pharmacy received NBA Accreditation for UG Program", "date": "2025" },
+    { "title": "ZSCALER TechCamp (IIIC)", "details": "3-day TechCamp on Zero Trust Cloud Security", "date": "Oct 13-15, 2025" },
+    { "title": "ECE Robotic Competition Win", "details": "ECE students won 1st Prize at INFINIUM 2025, IIT Hyderabad", "date": "Oct 5, 2025" },
+    { "title": "Parampara 2025", "details": "National Level MBA Fest", "date": "March 28, 2025" },
+    { "title": "Pharmasamprathi 2025", "details": "2-day National Level Pharmacy Technical Symposium", "date": "Feb 19-20, 2025" }
+  ]
+}

@@ -1,0 +1,52 @@
+services:
+  # ---------------------------------------------------------------------
+  # Backend — FastAPI + RAG chatbot
+  # ---------------------------------------------------------------------
+  - type: web
+    name: nnrg-backend
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
+    healthCheckPath: /health
+    envVars:
+      - key: LLM_PROVIDER
+        value: groq
+      - key: GROQ_API_KEY
+        sync: false          # set manually in Render dashboard — never commit real keys
+      - key: GROQ_MODEL
+        value: llama-3.3-70b-versatile
+      - key: EMBEDDING_MODEL
+        value: all-MiniLM-L6-v2
+      - key: ADMIN_API_KEY
+        sync: false          # set manually in Render dashboard to a long random string
+      - key: CORS_ORIGINS
+        value: "https://nnrg-frontend.onrender.com"   # update after frontend deploys
+      - key: VECTOR_STORE_DIR
+        value: /var/data/vector_store
+      - key: UPLOAD_DIR
+        value: /var/data/uploads
+      - key: LOG_LEVEL
+        value: INFO
+    disk:
+      name: nnrg-data
+      mountPath: /var/data
+      sizeGB: 1
+
+  # ---------------------------------------------------------------------
+  # Frontend — React + Vite static site
+  # ---------------------------------------------------------------------
+  - type: web
+    name: nnrg-frontend
+    runtime: static
+    rootDir: frontend
+    buildCommand: "npm install && npm run build"
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_URL
+        value: "https://nnrg-backend.onrender.com"   # update after backend deploys
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
